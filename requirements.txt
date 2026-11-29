@@ -1,0 +1,18 @@
+# The libraries listed in Appendix A of the book. Install PyTorch first (see README), then:
+#   pip install -r requirements.txt
+numpy
+pandas
+matplotlib
+scipy
+scikit-learn
+ipykernel
+tiktoken
+transformers
+datasets
+accelerate
+peft
+sentence-transformers
+python-dotenv
+pypdf
+# optional: only for the cells that call an LLM through an API (Module 17, Capstone IV)
+anthropic

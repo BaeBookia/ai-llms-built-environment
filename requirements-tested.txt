@@ -1,0 +1,12 @@
+# Exact versions used to test this repository (29 November 2026, Python 3.13, CPU).
+# Use these if a newer release breaks something.
+torch==2.15.0
+numpy==2.5.3
+pandas==3.0.5
+matplotlib==3.11.2
+scipy==1.18.1
+scikit-learn==1.9.1
+tiktoken==0.14.0
+anthropic==2.14.0
+nbclient==0.11.0
+ipykernel==7.4.0
