@@ -1,0 +1,15 @@
+# secrets and private data: never commit
+.env
+data/private/
+# environments and caches
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+# files the code downloads or creates when you run it
+input.txt
+corpus.txt
+*.pt
+*.pkl
+*.epub
+data/concrete.csv
+part5/concrete.csv
