@@ -1,0 +1,17 @@
+name: smoke test
+on: [push, pull_request]
+jobs:
+  notebooks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install
+        run: |
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+          pip install numpy pandas matplotlib scipy scikit-learn tiktoken python-dotenv nbclient ipykernel
+          python -m ipykernel install --user --name python3
+      - name: Run every notebook (long, network and API cells skipped)
+        run: python tests/run_notebooks.py
